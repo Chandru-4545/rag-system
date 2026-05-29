@@ -1,0 +1,32 @@
+# Secret keys — never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Qdrant local storage
+qdrant_data/
+
+# Uploads temp folder
+/tmp/
+
+# Node / React
+rag-ui/node_modules/
+rag-ui/dist/
+rag-ui/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

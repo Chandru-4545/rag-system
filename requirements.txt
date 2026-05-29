@@ -1,0 +1,12 @@
+groq
+sentence-transformers
+qdrant-client
+langchain
+pymupdf
+python-docx
+beautifulsoup4
+atlassian-python-api
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
